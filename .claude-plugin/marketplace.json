@@ -1,0 +1,17 @@
+{
+  "name": "meshlite",
+  "owner": {
+    "name": "Toda Labs",
+    "email": "hello@meshlite.io"
+  },
+  "metadata": {
+    "description": "Official MeshLite plugin: skills that add a live, talking AI avatar to websites, web apps and voice agents."
+  },
+  "plugins": [
+    {
+      "name": "meshlite",
+      "source": "./",
+      "description": "Add a live, talking MeshLite AI avatar to a website, web app or voice agent."
+    }
+  ]
+}

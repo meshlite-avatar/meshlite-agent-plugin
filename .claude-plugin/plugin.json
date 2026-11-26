@@ -1,0 +1,24 @@
+{
+  "name": "meshlite",
+  "displayName": "MeshLite",
+  "version": "0.1.0",
+  "description": "Add a live, talking MeshLite AI avatar to a website, web app or voice agent (LiveKit, Pipecat, ElevenLabs Agents). Follows MeshLite's integration guide and keeps the secret key out of the conversation.",
+  "author": {
+    "name": "Toda Labs",
+    "email": "hello@meshlite.io",
+    "url": "https://meshlite.io"
+  },
+  "homepage": "https://meshlite.io/docs",
+  "license": "Apache-2.0",
+  "keywords": [
+    "avatar",
+    "ai-avatar",
+    "talking-avatar",
+    "lip-sync",
+    "voice-agent",
+    "livekit",
+    "pipecat",
+    "elevenlabs",
+    "meshlite"
+  ]
+}
