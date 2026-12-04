@@ -1,6 +1,6 @@
 # MeshLite plugin for coding agents
 
-This plugin gives a coding agent the skills to add a live, talking [MeshLite](https://meshlite.io) AI avatar to a website, a web app or a voice agent. The agent follows MeshLite's integration guide, writes the server route and the page code, and keeps the MeshLite secret key out of the conversation.
+Ask your coding agent to add a talking avatar to your website or to your voice AI agent. This plugin gives it the skills to add a real-time AI avatar from [MeshLite](https://meshlite.io) to a web page, a LiveKit agent or a Pipecat bot. The coding agent follows MeshLite's integration guide, writes the server route and the page code, and keeps the MeshLite secret key out of the conversation.
 
 ## Skills
 
